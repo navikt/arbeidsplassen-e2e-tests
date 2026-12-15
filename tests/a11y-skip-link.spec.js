@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures.js";
 import {getDevDomain} from "./helpers.js";
 
 test("Skip-lenken kan nås tidlig med tastatur og hopper til hovedinnhold", async ({ page }) => {

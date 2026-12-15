@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures.js";
 import { getDevDomain, getLoggedInPage } from "./helpers";
 import AxeBuilder from "@axe-core/playwright";
 

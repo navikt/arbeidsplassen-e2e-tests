@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures.js";
 import { getDevDomain } from "./helpers";
 
 // TODO: Kopiere disse testene for andre nøkkelsider (søk, stillingsdetalj)
