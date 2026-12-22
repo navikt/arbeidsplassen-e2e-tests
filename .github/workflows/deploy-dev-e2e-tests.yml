@@ -21,12 +21,12 @@ jobs:
       id-token: write
       actions: read
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           repository: navikt/arbeidsplassen-e2e-tests
           fetch-depth: 0
       - name: Build and push
-        uses: nais/docker-build-push@v0
+        uses: nais/docker-build-push@v1
         id: docker-build-push
         with:
           team: arbeidsplassen
@@ -34,7 +34,7 @@ jobs:
             CACHE_BUST=${{ github.run_id }}-${{ github.run_attempt }}
           image_suffix: arbeidsplassen-e2e-tests
       - name: Deploy to Nais
-        uses: nais/deploy/actions/deploy@v2
+        uses: nais/deploy/actions/deploy@v3
         env:
           CLUSTER: dev-gcp
           RESOURCE: .nais/dev-e2e-tests.yaml

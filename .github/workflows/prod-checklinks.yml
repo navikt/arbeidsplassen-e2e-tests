@@ -27,12 +27,12 @@ jobs:
         ports:
           - 8888:8888
     steps:
-    - uses: actions/checkout@v6
-    - uses: pnpm/action-setup@41ff72655975bd51cab0327fa583b6e92b6d3061 #v4
+    - uses: actions/checkout@v7
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 #v4
       name: Install pnpm
       with:
         run_install: false
-    - uses: actions/setup-node@v6
+    - uses: actions/setup-node@v7
       with:
         node-version: lts/*
         cache: 'pnpm'
@@ -56,7 +56,7 @@ jobs:
         GITHUB_RUN_ID: ${{ github.run_id }}
         NAIS_JOBS_URL: "https://console.nav.cloud.nais.io/team/arbeidsplassen/jobs"
       run: pnpm exec playwright test prod-checklinks
-    - uses: actions/upload-artifact@v6
+    - uses: actions/upload-artifact@v7
       if: ${{ !cancelled() }}
       with:
         name: playwright-report
