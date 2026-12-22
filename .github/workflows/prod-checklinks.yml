@@ -46,7 +46,7 @@ jobs:
         pnpm config set //npm.pkg.github.com/:_authToken $NPM_AUTH_TOKEN
         pnpm install --prefer-offline --ignore-scripts --frozen-lockfile
     - name: Install Playwright Browsers
-      run: pnpm exec playwright install --with-deps
+      run: pnpm exec playwright install --with-deps chromium
     - name: Run Playwright tests
       env:
         HTML_VALIDATOR_URL: "http://nu-html-checker:8888/?out=json"

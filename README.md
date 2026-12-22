@@ -17,7 +17,7 @@ Testene som ikke er avhengig av en innlogget bruker kjører mot produksjon.
 Installer avhengigheter og Playwright-browsere:
 ```bash
 pnpm install --frozen-lockfile
-pnpm exec playwright install --with-deps
+pnpm exec playwright install --with-deps chromium
 ```
 ### Start Playwright GUI lokalt
 

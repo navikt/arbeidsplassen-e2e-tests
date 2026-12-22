@@ -28,6 +28,8 @@ jobs:
         id: docker-build-push
         with:
           team: arbeidsplassen
+          build_args: |
+            CACHE_BUST=${{ github.run_id }}-${{ github.run_attempt }}
       - name: Deploy to Nais
         uses: nais/deploy/actions/deploy@v2
         env:
