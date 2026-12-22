@@ -12,9 +12,7 @@ spec:
   schedule: "*/2 6-23 * * *"
   backoffLimit: 0
   command:
-    - pnpm
-    - exec
-    - playwright
+    - /app/node_modules/.bin/playwright
     - test
     - prod-uptest
   concurrencyPolicy: Forbid

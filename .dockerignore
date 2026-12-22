@@ -1,0 +1,9 @@
+.git
+.github
+.idea
+.nais
+node_modules
+test-results
+playwright-report
+*.md
+Dockerfile
