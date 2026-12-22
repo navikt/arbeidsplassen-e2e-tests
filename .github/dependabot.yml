@@ -46,3 +46,8 @@ updates:
       docker:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "*node"
+        versions: [">= 25, < 26", ">= 27, < 28", ">= 29, < 30", ">= 31, < 32"]
+      - dependency-name: "ubuntu"
+        versions: [">= 24.5, < 26", ">= 26.5, < 28", ">= 28.5, < 30"]
