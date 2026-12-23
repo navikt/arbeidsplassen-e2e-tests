@@ -1,13 +1,13 @@
-FROM node:24-trixie-slim AS deps
+FROM node:26-trixie-slim AS deps
 WORKDIR /app
 RUN corepack enable pnpm
 COPY pnpm-lock.yaml package.json ./
 RUN pnpm install --frozen-lockfile
 
-FROM node:24-trixie-slim AS node
+FROM node:26-trixie-slim AS node
 
 # Ubuntu LTS has far fewer open CVEs than Debian for Chromium's dependencies
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 ENV TZ="Europe/Oslo"
 ENV PLAYWRIGHT_BROWSERS_PATH=/app/playwright-install
